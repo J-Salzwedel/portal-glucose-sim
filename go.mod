@@ -1,3 +1,3 @@
-module https://github.com
+module portal-glucose-sim
 
 go 1.22
