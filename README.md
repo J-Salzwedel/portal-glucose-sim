@@ -1,6 +1,6 @@
 ![Go Simulation Tests](https://github.com)
 # portal-glucose-sim
-Portalvenöse Glukosedynamik + Closedloopregelung + Safetyinterlock
+Portal venous glucose dynamics + closedloop control + safety interlock
 
 # Portalvenous Closedloop Glucose Control Simulator
 
